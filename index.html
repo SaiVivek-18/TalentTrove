@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentTrove – Artist Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">TalentTrove</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Artists</a>
+            <a href="#">Categories</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Discover Amazing Artists</h1>
+            <p>Explore a world of creativity. Showcase your portfolio. Get discovered.</p>
+            <button class="btn">Get Started</button>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-container">
+        <input type="text" id="search" placeholder="Search artists...">
+    </section>
+
+    <!-- Artist Cards -->
+    <section class="artist-grid" id="artistGrid">
+
+        <!-- Artist 1 -->
+        <div class="artist-card">
+            <img src="https://images.pexels.com/photos/1704488/pexels-photo-1704488.jpeg" alt="Artist">
+            <h3>Aarav Sharma</h3>
+            <p>Digital Illustrator</p>
+            <button class="view-btn" onclick="openModal(0)">View Portfolio</button>
+        </div>
+
+        <!-- Artist 2 -->
+        <div class="artist-card">
+            <img src="https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg" alt="Artist">
+            <h3>Sophia Patel</h3>
+            <p>Concept Artist</p>
+            <button class="view-btn" onclick="openModal(1)">View Portfolio</button>
+        </div>
+
+        <!-- Artist 3 -->
+        <div class="artist-card">
+            <img src="https://images.pexels.com/photos/977642/pexels-photo-977642.jpeg" alt="Artist">
+            <h3>Daniel Lee</h3>
+            <p>Photographer</p>
+            <button class="view-btn" onclick="openModal(2)">View Portfolio</button>
+        </div>
+
+    </section>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="artistName"></h2>
+            <div id="portfolioImages"></div>
+        </div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
